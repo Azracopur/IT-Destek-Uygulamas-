@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>new_itdestekuygulamas_53995</Name>
+  <AppVersion>2025-10-20T17:13:42Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.25101.17.0</CreatedByClientVersion>
+  <MinClientVersion>3.25101.17.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"640","primaryDeviceHeight":"1136","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Phone","showStatusBar":"false","publisherVersion":"3.25101.17","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20251020T171342Z-3.25101.17.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
+  <DisplayName>IT Destek Uygulaması</DisplayName>
+  <Description>Tasarım bitti</Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{"d21ccc9c-5211-4f94-8b61-ab7098ad2e44":{"id":"/providers/microsoft.powerapps/apis/"[YOUR_SHAREPOINT_SITE_URL_HERE]","displayName":"SharePoint","iconUri":"https://conn-afd-prod-endpoint-bmc9bqahasf3grgk.b01.azurefd.net/v1.0.1769/1.0.1769.4352/"[YOUR_SHAREPOINT_SITE_URL_HERE]","dataSources":["[YOUR_SHAREPOINT_LIST_NAME","[YOUR_SHAREPOINT_LIST_NAME"],"dependencies":[],"dependents":[],"parameterHints":{},"parameterHintsV2":{},"isOnPremiseConnection":false,"bypassConsent":false,"dataSets":{"[YOUR_SHAREPOINT_SITE_URL_HERE]":{"dataSources":{"[YOUR_SHAREPOINT_LIST_NAME":{"tableName":"6790bc07-8811-4a1e-bc6f-58306ce90392"},"[YOUR_SHAREPOINT_LIST_NAME":{"tableName":"c30af31d-c819-4037-9b42-8fad7bb8619e"}}}},"apiTier":"Standard","actions":["providers/PowerPlatform.Governance/Operations/Read","providers/PowerPlatform.Governance/Operations/Write"]}}</ConnectionReferences>
+  <DatabaseReferences>{}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/new_itdestekuygulamas_53995_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/new_itdestekuygulamas_53995_DocumentUri.msapp</DocumentUri>
+  <AdditionalUris>
+    <AdditionalUri>/CanvasApps/new_itdestekuygulamas_53995_AdditionalUris0_identity.json</AdditionalUri>
+  </AdditionalUris>
+</CanvasApp>
